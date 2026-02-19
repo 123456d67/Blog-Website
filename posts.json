@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Web Development",
+    "author": "Jane Doe",
+    "date": "2024-01-15",
+    "category": "Web Development",
+    "summary": "A comprehensive guide for beginners looking to start their journey in web development.",
+    "content": "Web development is an exciting field that combines creativity with technical skills. Whether you're looking to build websites, web applications, or pursue a career in tech, understanding the fundamentals is crucial.\n\nThe three core technologies you need to master are HTML, CSS, and JavaScript. HTML provides the structure, CSS handles the styling and layout, and JavaScript adds interactivity and dynamic behavior.\n\nStart by building simple projects like a personal portfolio or a blog. Practice regularly and don't be afraid to make mistakes.",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=400&fit=crop"
+  },
+  {
+    "id": 2,
+    "title": "The Power of Responsive Design",
+    "author": "John Smith",
+    "date": "2024-01-20",
+    "category": "Design",
+    "summary": "Discover why responsive design is essential in today's multi-device world.",
+    "content": "In today's digital landscape, users access websites from a variety of devices - smartphones, tablets, laptops, and desktops. Responsive design ensures your website looks great and functions well on all screen sizes.\n\nThe key principles of responsive design include flexible grids, flexible images, and media queries. CSS Grid and Flexbox have made creating responsive layouts easier than ever before.\n\nMobile-first design is a popular approach where you design for mobile devices first, then progressively enhance the experience for larger screens.",
+    "image": "https://images.unsplash.com/photo-1547658719-da2b51169166?w=800&h=400&fit=crop"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript ES6+ Features",
+    "author": "Sarah Johnson",
+    "date": "2024-02-01",
+    "category": "JavaScript",
+    "summary": "Explore modern JavaScript features that will make your code cleaner and more efficient.",
+    "content": "JavaScript has evolved significantly with ES6 and beyond. These modern features have transformed how we write JavaScript code, making it more concise and powerful.\n\nArrow functions provide a shorter syntax and lexically bind the 'this' value. Destructuring allows you to extract values from arrays and objects easily. Template literals make string interpolation simple and readable.\n\nPromises and async/await have revolutionized asynchronous programming in JavaScript.",
+    "image": "https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=800&h=400&fit=crop"
+  },
+  {
+    "id": 4,
+    "title": "CSS Grid vs Flexbox",
+    "author": "Mike Chen",
+    "date": "2024-02-10",
+    "category": "CSS",
+    "summary": "Understanding the differences between CSS Grid and Flexbox.",
+    "content": "CSS Grid and Flexbox are both powerful layout systems, but they excel in different scenarios. Understanding when to use each will make you a more effective developer.\n\nFlexbox is designed for one-dimensional layouts - either rows or columns. It's perfect for navigation bars, card layouts, and centering content.\n\nCSS Grid is a two-dimensional layout system that works with both rows and columns simultaneously. It's ideal for page layouts and complex grid systems.",
+    "image": "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?w=800&h=400&fit=crop"
+  },
+  {
+    "id": 5,
+    "title": "Building Accessible Websites",
+    "author": "Emily Rodriguez",
+    "date": "2024-02-18",
+    "category": "Accessibility",
+    "summary": "Learn why web accessibility matters and how to create inclusive experiences.",
+    "content": "Web accessibility ensures that people with disabilities can use your website effectively. It's not just the right thing to do - it's often legally required and benefits all users.\n\nStart with semantic HTML. Use proper heading hierarchy, meaningful link text, and appropriate ARIA labels when necessary. Ensure sufficient color contrast.\n\nKeyboard navigation is crucial. All interactive elements should be accessible via keyboard.",
+    "image": "https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=800&h=400&fit=crop"
+  },
+  {
+    "id": 6,
+    "title": "Version Control with Git",
+    "author": "David Park",
+    "date": "2024-02-25",
+    "category": "Tools",
+    "summary": "Master the basics of Git and improve your development workflow.",
+    "content": "Git is an essential tool for modern software development. It allows you to track changes, collaborate with others, and maintain different versions of your code.\n\nThe basic Git workflow involves creating a repository, making changes, staging those changes, and committing them with descriptive messages.\n\nPlatforms like GitHub, GitLab, and Bitbucket provide hosting for Git repositories and add collaboration features.",
+    "image": "https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=800&h=400&fit=crop"
+  }
+]

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">My Blog</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="homePage">
+            <div class="controls">
+                <input type="text" id="search" placeholder="Search posts...">
+                <select id="category">
+                    <option value="">All Categories</option>
+                </select>
+            </div>
+            <div id="posts"></div>
+        </div>
+
+        <div id="postPage" style="display:none;">
+            <button id="back">← Back</button>
+            <div id="post"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
